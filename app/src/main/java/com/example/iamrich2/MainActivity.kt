@@ -7,6 +7,7 @@ import android.view.View
 import android.widget.Button
 import android.widget.ImageView
 import android.widget.TextView
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -27,16 +28,22 @@ class MainActivity : AppCompatActivity() {
             insets
         }
 
-        titleText=findViewById(R.id.titleTextView)
-        myDiamondImage=findViewById(R.id.diamondView)
-        myButton=findViewById(R.id.richButton)
+        titleText = findViewById(R.id.titleTextView)
+        myDiamondImage = findViewById(R.id.diamondView)
+        myButton = findViewById(R.id.richButton)
 
         myButton.setOnClickListener {
+            Toast.makeText(this, "Clicked the button", Toast.LENGTH_LONG)
+                .show()
             Log.d("button", "button clicked")
-            myDiamondImage.visibility= View.VISIBLE
-            var richString="I am Rich!"
-            titleText.text=richString.toString()
+            myDiamondImage.visibility = View.VISIBLE
+            val richString = "I am Rich!"
+            //titleText.text=richString.toString()
+            titleText.text = richString
+        }
+
 
         }
+
+
     }
-}
