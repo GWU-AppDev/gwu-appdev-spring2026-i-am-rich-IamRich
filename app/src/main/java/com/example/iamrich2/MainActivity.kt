@@ -40,6 +40,7 @@ class MainActivity : AppCompatActivity() {
             val richString = "I am Rich!"
             //titleText.text=richString.toString()
             titleText.text = richString
+            //test
         }
 
 
